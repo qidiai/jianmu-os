@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.so
+*.dll
+*.dylib
+test_*
+_clean_*
+verify_clean.py
+深度测评报告.md
